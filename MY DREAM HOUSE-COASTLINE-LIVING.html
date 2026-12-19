@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coastline Living - My Dream House</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#FAF9F6;color:#263F50}
+h1,h2,h3{font-family:'Playfair Display',serif}
+header{background:#263F50;color:#fff;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:10px}
+.logo{font-size:23px;font-weight:800;cursor:pointer}.logo span{color:#FF8A5C}
+nav a{color:#fff;text-decoration:none;margin-left:12px;font-size:13px;cursor:pointer}
+nav a:hover,nav a.active{color:#FF8A5C}
+.page{display:none;animation:fade .4s ease}
+.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.hero{background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80');background-size:cover;background-position:center;text-align:center;padding:90px 20px;color:#fff}
+.hero h1{font-size:50px;line-height:1.1;margin:15px 0}
+.hero p{max-width:650px;margin:0 auto 20px}
+.btn{background:linear-gradient(45deg,#C46B4E,#FF8A5C);color:#fff;padding:13px 28px;border-radius:30px;text-decoration:none;font-weight:600;display:inline-block;border:none;cursor:pointer}
+.container{max-width:1100px;margin:auto;padding:45px 20px}
+h2{font-size:36px;text-align:center}h2 span{color:#C46B4E}
+.sub{text-align:center;max-width:650px;margin:10px auto 30px;color:#777}
+.cards{display:flex;gap:20px;flex-wrap:wrap}
+.card{flex:1;min-width:260px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08);cursor:pointer;transition:.3s}
+.card:hover{transform:translateY(-8px)}
+.card img{width:100%;height:190px;object-fit:cover}
+.card div{padding:20px;text-align:center}
+.card div p{color:#777;font-size:14px;margin-top:6px}
+.back{margin-bottom:20px;background:#263F50;color:#fff;border:none;padding:10px 20px;border-radius:20px;cursor:pointer}
+.gallery{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:14px}
+.plan{background:linear-gradient(135deg,#263F50,#C46B4E);color:#fff;padding:30px;border-radius:20px;display:flex;gap:30px;flex-wrap:wrap}
+.plan div{flex:1;min-width:240px}.plan li{margin:10px 0;list-style:none}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+th,td{padding:14px;text-align:left;border-bottom:1px solid #eee}th{background:#263F50;color:#fff}
+.colors{display:flex;gap:14px;flex-wrap:wrap}
+.color-box{flex:1;min-width:130px;padding:20px;border-radius:14px;text-align:center;color:#fff}
+.c1{background:#263F50}.c2{background:#C46B4E}.c3{background:#F3E9D9;color:#263F50}.c4{background:#fff;color:#263F50;border:1px solid #ddd}
+.team{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.member{flex:1;min-width:220px;max-width:300px;background:#fff;text-align:center;padding:25px;border-radius:18px;box-shadow:0 10px 25px rgba(0,0,0,.08)}
+.avatar{width:85px;height:85px;border-radius:50%;background:#C46B4E;color:#fff;font-size:36px;line-height:85px;margin:0 auto 10px}
+.contact-box{background:#fff;padding:30px;border-radius:18px;display:flex;gap:25px;flex-wrap:wrap;box-shadow:0 10px 25px rgba(0,0,0,.08)}
+input,textarea,select{width:100%;padding:13px;margin:8px 0;border:2px solid #eee;border-radius:10px}
+footer{background:#263F50;color:#fff;text-align:center;padding:22px;margin-top:20px}
+@media(max-width:700px){.hero h1{font-size:34px}.gallery{grid-template-columns:1fr 1fr}header{justify-content:center}nav{display:flex;flex-wrap:wrap;justify-content:center}nav a{margin:5px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo" onclick="showPage('home')">COASTLINE <span>LIVING</span></div>
+<nav>
+<a onclick="showPage('home')" id="link-home" class="active">Home</a>
+<a onclick="showPage('vision')" id="link-vision">Vision</a>
+<a onclick="showPage('rooms')" id="link-rooms">Rooms</a>
+<a onclick="showPage('plan')" id="link-plan">Plan</a>
+<a onclick="showPage('gallery')" id="link-gallery">Gallery</a>
+<a onclick="showPage('materials')" id="link-materials">Materials</a>
+<a onclick="showPage('budget')" id="link-budget">Budget</a>
+<a onclick="showPage('team')" id="link-team">Team</a>
+<a onclick="showPage('contact')" id="link-contact">Contact</a>
+</nav>
+</header>
+
+<!-- HOME PAGE - ONLY THIS SHOWS FIRST -->
+<div id="page-home" class="page active">
+<div class="hero">
+<small style="background:#C46B4E;padding:7px 16px;border-radius:20px;font-size:12px">✦ MY DREAM HOUSE ✦</small>
+<h1>Not Just a House,<br>It's a Dream ✨</h1>
+<p>A bright coastal-inspired home with open-plan spaces, soft colors and a strong connection to the garden.</p>
+<p>👇 Click any option below to open that page 👇</p>
+</div>
+<div class="container">
+<h2>Choose <span>An Option</span></h2>
+<p class="sub">Click one card — only that page will open, nothing else below.</p>
+<div class="cards">
+<div class="card" onclick="showPage('vision')"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"><div><h3>💡 Our Vision</h3><p>Our story & idea →</p></div></div>
+<div class="card" onclick="showPage('rooms')"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80"><div><h3>🛋️ Rooms</h3><p>Living, Kitchen, Bedroom →</p></div></div>
+<div class="card" onclick="showPage('plan')"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80"><div><h3>🏠 Floor Plan</h3><p>Ground + First Floor →</p></div></div>
+<div class="card" onclick="showPage('gallery')"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80"><div><h3>🖼️ Gallery</h3><p>Photos of house →</p></div></div>
+<div class="card" onclick="showPage('materials')"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80"><div><h3>🎨 Materials</h3><p>Colors & Smart Home →</p></div></div>
+<div class="card" onclick="showPage('budget')"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80"><div><h3>💰 Budget</h3><p>Cost & Timeline →</p></div></div>
+<div class="card" onclick="showPage('team')"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80"><div><h3>👥 Our Team</h3><p>Fatima, Tehreem, Rayan →</p></div></div>
+<div class="card" onclick="showPage('contact')"><img src="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=800&q=80"><div><h3>💌 Contact Us</h3><p>Send message →</p></div></div>
+</div>
+</div>
+</div>
+
+<!-- VISION PAGE -->
+<div id="page-vision" class="page"><div class="container">
+<button class="back" onclick="showPage('home')">← Back to Home</button>
+<h2>Our <span>Vision</span></h2><p class="sub">We wanted a house that feels like holiday every day. Sunlight, sea breeze, open spaces, garden family time.</p>
+<div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"><div><h3>☀️ Bright & Open</h3><p>Open-plan living + kitchen, large windows, high ceilings.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80"><div><h3>🛏️ Relaxing Bedrooms</h3><p>Soft colors, calm feeling, reading corner, balcony view.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80"><div><h3>🌿 Garden Connected</h3><p>Every room opens to green space, patio seating.</p></div></div>
+</div></div></div>
+
+<!-- ROOMS PAGE -->
+<div id="page-rooms" class="page"><div class="container">
+<button class="back" onclick="showPage('home')">← Back to Home</button>
+<h2>Inside The <span>Rooms</span></h2><p class="sub">Each room has its own mood and purpose.</p>
+<div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80"><div><h3>🛋️ Living Room</h3><p>Heart of house. Big sofa, TV wall.<br><b>18 x 14 ft</b></p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800&q=80"><div><h3>🍳 Kitchen</h3><p>Open kitchen with island.<br><b>14 x 12 ft</b></p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&q=80"><div><h3>👑 Master Bedroom</h3><p>Balcony + study corner.<br><b>16 x 14 ft</b></p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80"><div><h3>📚 Study Room</h3><p>Quiet room for study & classes.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=800&q=80"><div><h3>🛁 Bathroom</h3><p>Rain shower, large mirror.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80"><div><h3>🌳 Garden</h3><p>Evening chai spot, swing, lights.</p></div></div>
+</div></div></div>
+
+<!-- PLAN PAGE -->
+<div id="page-plan" class="page"><div class="container">
+<button class="back" onclick="showPage('home')">← Back to Home</button>
+<h2>House <span>Layout</span></h2><p class="sub">Ground floor for family + guests. First floor private.</p>
+<div class="plan">
+<div><h3>🏠 Ground Floor</h3><ul><li>✓ Entrance + Foyer</li><li>✓ Living Room</li><li>✓ Kitchen + Dining</li><li>✓ Guest Room</li><li>✓ Garden Access</li></ul></div>
+<div><h3>🏡 First Floor</h3><ul><li>✓ Master Bedroom + Balcony</li><li>✓ Bedroom 2 + 3</li><li>✓ Study Room</li><li>✓ Family Lounge</li><li>✓ Terrace</li></ul></div>
+</div></div></div>
+
+<!-- GALLERY PAGE -->
+<div id="page-gallery" class="page"><div class="container">
+<button class="back" onclick="showPage('home')">← Back to Home</button>
+<h2>Photo <span>Journal</span></h2><p class="sub">Photos of our dream house.</p>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80">
+<img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800&q=80">
+<img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&q=80">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80">
+<img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80">
+</div></div></div>
+
+<!-- MATERIALS PAGE -->
+<div id="page-materials" class="page"><div class="container">
+<button class="back" onclick="showPage('home')">← Back to Home</button>
+<h2>Colors & <span>Materials</span></h2><p class="sub">Warm, natural and coastal.</p>
+<div class="colors">
+<div class="color-box c1"><b>Deep Base</b><br>#263F50</div>
+<div class="color-box c2"><b>Terracotta</b><br>#C46B4E</div>
+<div class="color-box c3"><b>Sand</b><br>#F3E9D9</div>
+<div class="color-box c4"><b>Soft White</b><br>#FAF9F6</div>
+</div>
+<br><div class="cards">
+<div class="card"><div><h3>🌿 Sustainable</h3><p>Solar Panels, Rainwater Harvesting, Natural Ventilation, LED Lights</p></div></div>
+<div class="card"><div><h3>🏠 Smart Home</h3><p>Smart Lights, Security Camera, Thermostat, Voice Control</p></div></div>
+<div class="card"><div><h3>🪵 Materials</h3><p>Wooden Floor, Tiles, Glass Windows, Cotton Curtains</p></div></div>
+</div></div></div>
+
+<!-- BUDGET PAGE -->
+<div id="page-budget" class="page"><div class="container">
+<button class="back" onclick="showPage('home')">← Back to Home</button>
+<h2>Budget & <span>Timeline</span></h2><p class="sub">Planning estimates only — not final prices.</p>
+<table><tr><th>Category</th><th>Share</th><th>Details</th></tr>
+<tr><td>Structure</td><td>40%</td><td>Foundation, Walls, Roof</td></tr>
+<tr><td>Interior</td><td>30%</td><td>Furniture, Paint, Flooring</td></tr>
+<tr><td>Outdoor</td><td>15%</td><td>Patio, Plants, Seating</td></tr>
+<tr><td>Smart + Solar</td><td>15%</td><td>Solar, Lights, Security</td></tr></table>
+<br><p style="text-align:center"><b>Stages:</b> Design → Structure → Finishing → Outdoor → Move In 🎉</p>
+</div></div>
+
+<!-- TEAM PAGE -->
+<div id="page-team" class="page"><div class="container">
+<button class="back" onclick="showPage('home')">← Back to Home</button>
+<h2>Meet Our <span>Team</span></h2><p class="sub">Made with love by our group.</p>
+<div class="team">
+<div class="member"><div class="avatar">F</div><h3>Fatima Aziz</h3><p>Design & Vision<br>Leader</p></div>
+<div class="member"><div class="avatar" style="background:#263F50">T</div><h3>Tehreem Hussain</h3><p>Content & Gallery</p></div>
+<div class="member"><div class="avatar" style="background:#FF8A5C">R</div><h3>Rayan Khan</h3><p>Website & GitHub</p></div>
+</div></div></div>
+
+<!-- CONTACT PAGE -->
+<div id="page-contact" class="page"><div class="container">
+<button class="back" onclick="showPage('home')">← Back to Home</button>
+<h2>Contact <span>Us</span></h2><p class="sub">Share feedback about our dream house.</p>
+<div class="contact-box">
+<form style="flex:1;min-width:280px" onsubmit="alert('Thank you! Message sent 💌');return false">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<select><option>What do you like most?</option><option>Living Room</option><option>Garden</option><option>Kitchen</option><option>Full House</option></select>
+<textarea rows="4" placeholder="Your Message"></textarea>
+<button class="btn" style="border:none;width:100%;cursor:pointer">Send Message 💌</button>
+</form>
+<div style="flex:1;min-width:250px"><h3>Get In Touch</h3><br><p>📍 Karachi, Pakistan<br>✉️ coastline.living@example.com<br>👥 Fatima, Tehreem, Rayan<br>📚 Applications of ICT</p></div>
+</div></div></div>
+
+<footer><p><b>COASTLINE LIVING</b> — My Dream House | Made with ❤️ by Fatima, Tehreem & Rayan</p></footer>
+
+<script>
+function showPage(name){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+name).classList.add('active');
+  document.querySelectorAll('nav a').forEach(a=>a.classList.remove('active'));
+  let link=document.getElementById('link-'+name);
+  if(link) link.classList.add('active');
+  window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
