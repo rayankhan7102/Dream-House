@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dream House</title>
+
+    <style>
+        /* Basic styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: beige;
+            color: darkslategray;
+        }
+
+        /* Header */
+        header {
+            background-color: darkslategray;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: teal;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Home section */
+        .home {
+            background-color: lightblue;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .home h2 {
+            font-size: 40px;
+        }
+
+        .home p {
+            font-size: 18px;
+        }
+
+        /* General sections */
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: teal;
+        }
+
+        /* Room cards */
+        .rooms {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px lightgray;
+        }
+
+        .card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Gallery */
+        .gallery img {
+            width: 250px;
+            height: 170px;
+            object-fit: cover;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: darkslategray;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile screen */
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .home h2 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>🏡 My Dream House</h1>
+        <p>A Beautiful Place to Live and Enjoy Life</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home -->
+    <section class="home" id="home">
+        <h2>Welcome to My Dream House</h2>
+        <p>A peaceful home surrounded by nature, comfort and beauty.</p>
+        <p>Where every corner tells a beautiful story!</p>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About My Dream House</h2>
+        <p>
+            My dream house is a beautiful and comfortable place.
+            It has a lovely garden, large windows and modern rooms.
+            I want my house to be peaceful, bright and full of happiness.
+        </p>
+    </section>
+
+    <!-- Rooms -->
+    <section id="rooms">
+        <h2>Explore My Rooms</h2>
+
+        <div class="rooms">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600" alt="Living room">
+                <h3>Living Room</h3>
+                <p>A comfortable place for family and guests.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600" alt="Kitchen">
+                <h3>Modern Kitchen</h3>
+                <p>A beautiful kitchen with modern appliances.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=600" alt="Bedroom">
+                <h3>Bedroom</h3>
+                <p>A peaceful room for rest and relaxation.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery">
+        <h2>Dream House Gallery</h2>
+
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600" alt="Beautiful house">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Modern home">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="House interior">
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+        <h2>Special Features</h2>
+
+        <p>🌳 Beautiful Green Garden</p>
+        <p>🏊 Swimming Pool</p>
+        <p>☀️ Solar Energy System</p>
+        <p>🚗 Large Parking Area</p>
+        <p>🌼 Beautiful Balcony</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: dreamhouse@example.com</p>
+        <p>Location: Pakistan</p>
+        <p>Thank you for visiting my dream house website!</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Dream House | Created with HTML and CSS</p>
+    </footer>
+
+</body>
+</html>
